@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    <style>
+        .grid-item1{ grid-area:header;}
+        .grid-item2{ grid-area:menu;}
+        .grid-item3{ grid-area:main;}
+        .grid-item4{ grid-area:footer;}
+
+        .grid-container {
+            display: grid;
+            grid-template-columns: auto auto auto auto auto;
+            grid-template-areas: 'header header header header'
+            'menu main main main'
+            'menu footer footer footer';
+            background-color: aqua;
+            padding : 10px;
+        }
+
+
+        .grid-container div {
+            background-color: aquamarine;
+            text-align: center;
+            padding: 10px;
+            border: 3px solid greenyellow;
+        }
+    </style>
+    </head>
+    <body>
+ <div class="grid container">
+<div class="grid-item1">Header</div>
+<div class="grid-item2">menu</div>
+ <div class="grid-item3">Main</div>
+<div class="grid-item4">footer</div>
+        </div>
+    </body>
+</html>
